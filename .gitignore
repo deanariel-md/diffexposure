@@ -1,0 +1,26 @@
+# data and results
+results/
+data/*
+!data/README.md
+NHANES/
+NHANES3/
+BOLD/
+*.csv
+!liu2025_adjustment_count.csv
+*.xpt
+*.dat
+*.sas
+*.part
+*.log
+
+# caches and environments
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+venv/
+.Rhistory
+.RData
+.Rproj.user/
+*.Rcheck/
+diffexposure_*.tar.gz

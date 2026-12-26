@@ -1,0 +1,24 @@
+Package: diffexposure
+Type: Package
+Title: Combined Estimate for an Exposure Defined as a Difference Between Two Measurements
+Version: 0.1.0
+Authors@R:
+    person("Dean", "Ariel", email = "deana@post.bgu.ac.il",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0009-0003-8552-104X"))
+Description: When the exposure is the difference between two measurements of
+    one quantity and the model adjusts for one of them, the estimate depends on
+    which one. Takes the model adjusted for the first measurement and the model
+    adjusted for the second, returns both estimates and the bracket they form,
+    and combines them with the ratio of the two error variances into one
+    estimate with an interval. Includes three ways to estimate that ratio:
+    from the two measurements alone, from duplicate measurements, or from three
+    readings by one instrument.
+License: MIT + file LICENSE
+URL: https://github.com/deanariel-md/diffexposure
+BugReports: https://github.com/deanariel-md/diffexposure/issues
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: stats
+Suggests: survival, testthat (>= 3.0.0)
+Config/testthat/edition: 3

@@ -1,0 +1,15 @@
+^scripts$
+^data$
+^results$
+^run_all\.py$
+^download_data\.py$
+^requirements.*\.txt$
+^README\.md$
+^CREDITS\.md$
+^LICENSE\.md$
+^CITATION\.cff$
+^\.github$
+^\.gitignore$
+^.*\.Rproj$
+^\.Rproj\.user$
+^__pycache__$

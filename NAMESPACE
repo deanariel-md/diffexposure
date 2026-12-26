@@ -1,0 +1,18 @@
+# Generated from the roxygen comments in R/two_rung.R; edit those, not this file.
+
+S3method(print,two_rung)
+export(two_rung)
+export(two_rung_ratio_identity)
+export(two_rung_ratio_replicates)
+export(two_rung_ratio_three_readings)
+export(two_rung_ratio_validation)
+importFrom(stats,coef)
+importFrom(stats,lm.fit)
+importFrom(stats,model.frame)
+importFrom(stats,model.matrix)
+importFrom(stats,model.response)
+importFrom(stats,qnorm)
+importFrom(stats,residuals)
+importFrom(stats,var)
+importFrom(stats,vcov)
+importFrom(stats,weights)

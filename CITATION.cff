@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "diffexposure: analysing the difference between two measurements as an exposure"
+type: software
+license: MIT
+version: 0.1.0
+repository-code: "https://github.com/deanariel-md/diffexposure"
+authors:
+  - family-names: Ariel
+    given-names: Dean
+    orcid: "https://orcid.org/0009-0003-8552-104X"
+    affiliation: "Ben-Gurion University of the Negev"
+  - family-names: Gal Oz
+    given-names: Amir
+    orcid: "https://orcid.org/0000-0002-8221-1818"
+    affiliation: "Tel Aviv Sourasky Medical Center"
+  - family-names: Laban
+    given-names: Guy
+    orcid: "https://orcid.org/0000-0002-3796-1804"
+    affiliation: "Ben-Gurion University of the Negev"
+  - family-names: Cohen
+    given-names: Seffi
+    orcid: "https://orcid.org/0000-0002-1135-0079"
+    affiliation: "Ben-Gurion University of the Negev"
+  - family-names: Abraham
+    given-names: Ivo
+    orcid: "https://orcid.org/0000-0002-5224-4977"
+    affiliation: "University of Arizona"
